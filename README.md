@@ -1,14 +1,33 @@
-# Visualizing a Linear Regression
+# Visualizing Linear Regression
 
-An interactive-free visual explanation of a least-squares model, with a held-out prediction check and a residual plot.
+Shows how a least-squares line relates to predictions and residuals on held-out synthetic points.
 
-This is a fresh implementation of the project idea, not a copy of the earlier tutorial or Kaggle code. The notebook generates its own demo inputs, and any reported scores describe that demo only.
+## How it works
+
+1. Generate a noisy straight-line relationship and split the observations.
+2. Fit intercept and slope on the training points with NumPy.
+3. Plot the line and inspect held-out prediction residuals in a separate panel.
 
 ## Run locally
 
-```sh
-python -m pip install notebook numpy matplotlib
-jupyter notebook linear-regression-visualization-reimplementation.ipynb
-```
+**Stack:** Python, Jupyter Notebook, NumPy, Matplotlib.
 
-Run the cells from top to bottom. No data download, saved output, or credentials are included.
+1. Download or clone this repository and open its folder in a terminal.
+2. Install dependencies, then open the notebook:
+
+   ```bash
+   python -m pip install notebook numpy matplotlib
+   jupyter notebook linear-regression-visualization-reimplementation.ipynb
+   ```
+
+3. Run the cells from top to bottom. No separate dataset is required.
+
+## Repository layout
+
+- [`linear-regression-visualization-reimplementation.ipynb`](linear-regression-visualization-reimplementation.ipynb): Project notebook.
+
+## Scope
+
+The relationship is generated to illustrate the method, not inferred from real measurements.
+
+This notebook is a fresh educational reimplementation of the project idea. It does not include copied tutorial code, credentials, or saved results.
